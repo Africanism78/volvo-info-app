@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Retour OAuth Volvo</title>
+</head>
+<body>
+  <h2>Votre code OAuth2 Volvo :</h2>
+  <div id="code"></div>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get('code');
+    document.getElementById('code').textContent = code || "Aucun code trouvé";
+  </script>
+</body>
+</html>
